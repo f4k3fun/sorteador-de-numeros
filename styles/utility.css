@@ -1,0 +1,36 @@
+.display-default{
+  display: grid;
+  grid-auto-flow: row;
+ 
+}
+
+.desktop-only {
+ display: none;
+}
+
+.mobile-only{
+  display: initial;
+}
+
+
+
+
+
+@media (width >= 80em){
+  .display-default{
+    grid-auto-flow: column;
+    grid-template-columns: 1fr 1fr;
+    
+  }
+
+  .desktop-only {
+      display: initial;
+
+  }
+
+.mobile-only {
+  display: none;
+}
+
+
+}
