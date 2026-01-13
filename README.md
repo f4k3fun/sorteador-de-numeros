@@ -3,7 +3,7 @@
 Protótipo de uma landing page responsiva para um **Sorteador de Números online**, desenvolvido com foco em layout moderno, organização visual e adaptação para diferentes tamanhos de tela (desktop e mobile).
 
 ## 📸 Pré-visualização
-![Preview do Sorteador de Números](capa-sorteador-de-numeros.png)
+![Preview do Sorteador de Números](capa-soteador-de-numeros.png)
 
 > Interface em tema escuro, com destaque para o formulário de sorteio e adaptação completa para dispositivos móveis.
 
